@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BooksStore</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <div class="overlay"></div>
+
+    <h1 class="header">BookSky</h1>
+    <button type="button" class="plus" onclick="Addbook()">+</button>
+    <div class="popup">
+        <h2>BOOK FOR SALE</h2>
+        <form action="">
+            <table>
+                <tr>
+                    <th>
+                        <label></label>
+                        <input type="text" class="inputaddbook1" placeholder="Enter Title">
+                        
+                    </th>
+                </tr>
+                <tr>
+                    <th>
+                        <label></label>
+                        <input type="text"  class="inputaddbook2" placeholder="Enter Author Name">
+
+                    </th>
+                </tr>
+                <tr>
+                    <th>
+                        <label></label>
+                        <textarea class="inputaddbook3" placeholder="Short Description.."></textarea>
+
+                    </th>
+                </tr>
+                
+
+
+            </table>
+            <br>
+             <button type="button" class="Add" >Add</button>
+              <button type="button"  id="closepop">Close</button>
+                       
+
+
+   
+       
+        
+        </form>
+    </div>
+    <div class="container">
+        <div class="book-container">
+            <h2>Rich Dad Poor Dad</h2>
+            <h5>Author:Zelensky</h5>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nisi nihil, placeat odit libero neque ducimus aperiam quam. Vel cum, a quis repellendus nam fugit laborum. Quae eveniet consequuntur illo enim.</p>
+        <button type="button" onclick="removeb(event)">Delete</button>
+    </div>
+    </div>
+    
+
+    
+</body>
+</html>
+
+<script src="script.js">
+    
+</script>
